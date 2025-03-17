@@ -46,3 +46,6 @@ for (WebSocketSession wsSession : roomSessions.get(roomId)) {
 }
 
 ```
+
+### 참고 링크(커밋)
+* [fix: WebSocketSession 동시성 문제 해결을 위한 synchronized 블록 적용](https://github.com/EUNCHAEv1006/lawcare-backend/commit/2ee21086348cdcb18aa00b2e6372453fd170cb44)
