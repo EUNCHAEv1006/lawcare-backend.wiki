@@ -83,7 +83,7 @@ erDiagram
         * id: 센터 식별자 (PK)
         * name, address, phone
         * 생성 및 수정 시간 관리 필드
-* CONSULTATION: 상담 세션 정보를 저장하는 테이블입니다.
+* CONSULTATION: 상담 세션 정보를 저장하는 테이블
     * 주요 필드
         * id: 상담 식별자 (PK)
         * user_id, counselor_id: 상담 참여자 (FK)
