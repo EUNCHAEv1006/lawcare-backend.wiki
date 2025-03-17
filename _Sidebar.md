@@ -1,3 +1,9 @@
+# 기획 및 설계
+- [아키텍처](https://github.com/EUNCHAEv1006/lawcare-backend/wiki/MSA-%EA%B8%B0%EB%B0%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [ERD](https://github.com/EUNCHAEv1006/lawcare-backend/wiki/ERD)
+- [추진 배경](https://github.com/EUNCHAEv1006/lawcare-backend/wiki/%EC%B6%94%EC%A7%84-%EB%B0%B0%EA%B2%BD)
+- [주요 기능](https://github.com/EUNCHAEv1006/lawcare-backend/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
+
 # Chat
 
 - [사용한 기술](https://github.com/EUNCHAEv1006/lawcare-backend/wiki/Chat#%EC%82%AC%EC%9A%A9%ED%95%9C-%EA%B8%B0%EC%88%A0)
