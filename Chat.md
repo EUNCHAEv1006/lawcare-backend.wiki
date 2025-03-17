@@ -1,3 +1,6 @@
+### 참고 링크(커밋)
+* [feat: 일대일 채팅 기능 구현 및 Spring Batch 아카이빙 연동](https://github.com/EUNCHAEv1006/lawcare-backend/commit/8f1774e7aaae1ac49ce778cd3821068aef725dbf)
+
 ### 사용한 기술
 1. 실시간 통신을 위한 Spring WebSocket
 2. 메시지 저장을 위한 Redis
